@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:40:00+09:00",
+ "generated_at": "2026-12-01T07:35:00+09:00",
  "jobs": [
   {
    "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3013612706/-tab__jd/",
@@ -10723,6 +10723,39 @@
    "japanese_requirement": "JLPT指定なし",
    "education_requirement": "学歴不問",
    "experience_requirement": "新卒・未経験可。Excel・Word基本操作。人材業経験2年以上優遇、普通免許尚可。集客業務は英語・ミャンマー語・ネパール語・インドネシア語の日常会話を活用"
+  },
+  {
+   "url": "https://hello-work.info/job/2703035866661/",
+   "notes": "11月30日受付。直接取得Cache miss、再検索で個票全文取得。5人採用、年間休日120日。応募時掲載状態再確認。",
+   "title": "営業",
+   "job_id": "hellowork-27030-35866661",
+   "salary": "月給25～30万円",
+   "source": "ハローワーク求人転載",
+   "status": "active",
+   "company": "BitHome株式会社",
+   "renewal": "該当なし",
+   "deadline": "2027-01-31",
+   "location": "大阪市中央区千日前1-5-19 寿楽ビル8階",
+   "judgement": "possible",
+   "visa_text": "記載なし",
+   "first_seen": "2026-12-01",
+   "prefecture": "大阪府",
+   "change_type": "new",
+   "description": "外国人向け不動産売買・賃貸仲介",
+   "last_changed": "2026-12-01",
+   "last_checked": "2026-12-01",
+   "contract_term": "期間の定めなし",
+   "source_job_id": "27030-35866661",
+   "employment_type": "正社員",
+   "region_priority": "osaka",
+   "conversion_record": "該当なし",
+   "application_method": "ハローワーク紹介状、履歴書、職歴あれば職務経歴書",
+   "foreign_staff_text": "外国語堪能なスタッフ在籍（国籍記載なし）",
+   "foreign_hiring_text": "記載なし",
+   "japanese_requirement": "N3以上（日本語非母語者）",
+   "conversion_to_regular": "該当なし",
+   "education_requirement": "不問",
+   "experience_requirement": "経験不問、普通自動車免許必須（AT可）、39歳以下、ミャンマー語・中国語・英語等尚可"
   },
   {
    "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&jGSHNo=&kJKbn=2&kJNo=2704000137768&screenId=GECA110010",
